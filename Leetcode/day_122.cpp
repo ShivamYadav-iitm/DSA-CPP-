@@ -23,15 +23,12 @@ public:
     double getBill(vector<int> product, vector<int> amount) {
         count++;
         double total = 0.0;
-        
         for (int i = 0; i < product.size(); ++i) {
             total += (double)price_map[product[i]] * amount[i];
         }
-        
         if (count % n == 0) {
             total *= (100.0 - discount) / 100.0;
         }
-        
         return total;
     }
 }; 
