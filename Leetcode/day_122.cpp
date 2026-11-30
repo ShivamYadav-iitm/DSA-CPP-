@@ -19,7 +19,6 @@ public:
             price_map[products[i]] = prices[i];
         }
     }
-    
     double getBill(vector<int> product, vector<int> amount) {
         count++;
         double total = 0.0;
