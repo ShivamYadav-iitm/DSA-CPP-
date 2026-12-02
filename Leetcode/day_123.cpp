@@ -7,7 +7,6 @@ class Solution {
 public:
     int nthUglyNumber(int n, int a, int b, int c) {
         long long la = a, lb = b, lc = c;
-
         auto gcd = [](long long x, long long y) {
             while (y != 0) {
                 long long r = x % y;
@@ -19,7 +18,6 @@ public:
         auto lcm = [&](long long x, long long y) {
             return x / gcd(x, y) * y;
         };
-
         long long ab = lcm(la, lb);
         long long bc = lcm(lb, lc);
         long long ac = lcm(la, lc);
