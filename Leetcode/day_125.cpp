@@ -13,13 +13,11 @@ private:
                 q.push(i);
             }
         }
-
         vector<int> order;
         while (!q.empty()) {
             int u = q.front();
             q.pop();
             order.push_back(u);
-
             for (int v : adj[u]) {
                 if (--indegree[v] == 0) {
                     q.push(v);
@@ -29,7 +27,6 @@ private:
 
         return order.size() == size ? order : vector<int>{};
     }
-
 public:
     vector<int> sortItems(int n, int m, vector<int>& group, vector<vector<int>>& beforeItems) {
         int groupId = m;
