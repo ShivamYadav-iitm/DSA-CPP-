@@ -17,6 +17,7 @@ public:
                 }
             }
         }
+
         vector<vector<int>> cost(n, vector<int>(n, INF));
         for (int i = 0; i < n; ++i) {
             for (int j = i + 1; j < n; ++j) {
@@ -38,6 +39,7 @@ public:
                 }
             }
         }
+        
         vector<vector<int>> dp(n + 1, vector<int>(k + 1, INF));
         dp[0][0] = 0;
         
