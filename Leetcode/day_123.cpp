@@ -35,7 +35,6 @@ public:
                 high = mid;
             }
         }
-
         return (int)low;
     }
 };
