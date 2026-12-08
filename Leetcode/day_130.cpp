@@ -21,14 +21,12 @@ public:
             
             long long rightSum = totalSum - prefixSum;
             long long rightAvg = (i == n - 1) ? 0 : rightSum / (n - i - 1);
-            
             long long diff = abs(leftAvg - rightAvg);
             if (diff < minDiff) {
                 minDiff = diff;
                 minIndex = i;
             }
         }
-        
         return minIndex;
     }
 };
