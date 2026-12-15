@@ -25,12 +25,10 @@ public:
                             land[r][c] = 0;
                         }
                     }
-
                     ans.push_back({i, j, r2, c2});
                 }
             }
         }
-
         return ans;
     }
 };
