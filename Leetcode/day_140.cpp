@@ -16,7 +16,6 @@ public:
             prefNums[i + 1] = prefNums[i] + nums[i];
             prefCost[i + 1] = prefCost[i] + cost[i];
         }
-
         vector<long long> dp(n + 1, LLONG_MAX);
         dp[n] = 0;
 
@@ -29,7 +28,6 @@ public:
                 dp[i] = min(dp[i], current);
             }
         }
-
         return dp[0];
     }
 };
