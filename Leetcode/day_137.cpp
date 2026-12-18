@@ -7,7 +7,6 @@ public:
         int m = land.size();
         int n = land[0].size();
         vector<vector<int>> ans;
-
         for (int i = 0; i < m; ++i) {
             for (int j = 0; j < n; ++j) {
                 if (land[i][j] == 1) {
@@ -28,6 +27,7 @@ public:
                 }
             }
         }
+        
         return ans;
     }
 };
