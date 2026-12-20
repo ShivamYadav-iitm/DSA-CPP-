@@ -20,7 +20,6 @@ public:
                 res += static_cast<long long>(submax) - submin;
             }
         }
-
         return res;
     }
 };
