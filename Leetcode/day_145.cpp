@@ -17,7 +17,6 @@ public:
             total += current;
             lastPos[c] = i;
         }
-
         return total;
     }
 };
