@@ -1,5 +1,4 @@
 #include <iostream>
-
 using namespace std;
 
 class Solution {
@@ -11,6 +10,6 @@ public:
         if (presses == 1) return 4;
         if (presses == 2) return 7;
         return 8;
-        
+
     }
 };
