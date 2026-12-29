@@ -25,7 +25,6 @@ public:
                 }
             }
         }
-
         return dp[total - 1];
     }
 };
