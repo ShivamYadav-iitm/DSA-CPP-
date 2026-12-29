@@ -11,7 +11,6 @@ public:
         for (const auto& e : edges) {
             need[e[1]] |= (1 << e[0]);
         }
-
         int total = 1 << n;
         vector<int> dp(total, -1);
         dp[0] = 0;
