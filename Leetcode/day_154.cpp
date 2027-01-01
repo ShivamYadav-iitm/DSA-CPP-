@@ -15,7 +15,6 @@ public:
                 k++;
             }
         }
-
         return k;
     }
 };
