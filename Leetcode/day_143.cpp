@@ -26,7 +26,6 @@ class Solution {
             }
             return false;
         }
-
         if (j < s2.size() && isdigit(s2[j])) {
             int val = 0;
             for (int k = j; k < s2.size() && isdigit(s2[k]); ++k) {
